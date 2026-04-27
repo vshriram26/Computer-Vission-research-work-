@@ -1,0 +1,1 @@
+A Computer Vision-based fault detection system for semiconductor quality control utilizing Convolutional Neural Networks (CNNs) and TensorFlow. This project implements real-time identification of diverse IC defects such as microcracks, misalignments, and electrical failures, achieving 91.9% accuracy through transfer learning.
